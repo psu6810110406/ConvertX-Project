@@ -21,17 +21,14 @@ export const BaseHtml = ({
       <link rel="icon" type="image/png" sizes="16x16" href={`${webroot}/favicon-16x16.png`} />
       <link rel="manifest" href={`${webroot}/site.webmanifest`} />
     </head>
-    <body class={`flex min-h-screen w-full flex-col bg-neutral-900 text-neutral-200`}>
+    <body class="flex min-h-screen w-full flex-col bg-slate-50 text-slate-800 antialiased">
       {children}
-      <footer class="w-full">
-        <div class="p-4 text-center text-sm text-neutral-500">
+      <footer class="mt-auto w-full border-t border-slate-200 bg-white/60">
+        <div class="p-4 text-center text-sm text-slate-500">
           <span>Powered by </span>
           <a
             href="https://github.com/C4illin/ConvertX"
-            class={`
-              text-neutral-400
-              hover:text-accent-500
-            `}
+            class="font-medium text-blue-600 transition-colors hover:text-blue-700 hover:underline"
           >
             ConvertX{" "}
           </a>

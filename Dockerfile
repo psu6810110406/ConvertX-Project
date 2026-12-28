@@ -114,7 +114,7 @@ COPY --from=base /app/dist/convertx /app/convertx
 RUN mkdir data
 
 COPY entrypoint.sh /entrypoint.sh
-RUN chmod +x /entrypoint.sh
+RUN sed -i 's/\r$//' /entrypoint.sh && chmod +x /entrypoint.sh
 
 EXPOSE 3000/tcp
 # used for calibre
