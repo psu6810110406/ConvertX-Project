@@ -71,7 +71,7 @@ if (process.env.NODE_ENV !== "production") {
   });
 }
 
-app.listen(process.env.PORT || 3000);
+app.listen({ port: Number(process.env.PORT || 3000), hostname: "0.0.0.0" });
 
 /**
  * Construct the server URL with explicit fallbacks for hostname and port. app.server?.hostname and
